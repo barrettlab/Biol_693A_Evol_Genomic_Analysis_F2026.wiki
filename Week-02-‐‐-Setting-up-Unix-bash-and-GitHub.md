@@ -1,7 +1,7 @@
 Welcome to the Biol_693A_Evol_Genomic_Analysis_F2026 wiki!
 
-# Week 1 Tutorial: Unix Setup, Conda, Essential Bash, & GitHub
-
+# Week 2 Tutorial: Unix Setup, Conda, Essential Bash, & GitHub
+# August 24, 2026
 **Course:** Biol 693A SPTP:Evolutionary Genomic Analysis  
 
 ---
