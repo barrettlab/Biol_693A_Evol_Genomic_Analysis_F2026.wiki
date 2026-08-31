@@ -209,6 +209,11 @@ ggsave("iris_sepal_scatter.pdf", p_iris, width = 6, height = 4.5)
 ## Scutellaria saxatilis is a rare member of the mint family with a patchy distribution throughout the eastern USA. We sample populations in OH, VA, and WV
 
 
+<img width="390" height="320" alt="Scut_sax" src="https://github.com/user-attachments/assets/ef4e6b0a-5352-449e-8413-99a9e6eb288f" />
+
+wildflowersearch.org
+
+
 ```{r}
 # ------------------------------------------------------------------------------
 # Step 0: Check and Install Missing Packages Automatically
