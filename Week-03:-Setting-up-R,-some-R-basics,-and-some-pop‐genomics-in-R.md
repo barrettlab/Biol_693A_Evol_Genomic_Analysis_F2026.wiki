@@ -40,7 +40,10 @@ Your working directory is the main folder where R reads input files (like VCFs o
 
 #### Method A: Setting Working Directory via RStudio Graphical Interface
 
-0. Move to your home folder ("~", or the squiggly tilde thing is a shortcut to HOME)
+#### First, move to your home folder ~, or the squiggly tilde thing is a shortcut to HOME
+
+```{r}
+
 setwd("~")
 getwd()
 
@@ -49,6 +52,8 @@ getwd()
 dir.create("evo-genomics-notebook")
 setwd("~/evo-genomics-notebook")
 getwd()
+
+```
 
 1. Go to the top menu bar in RStudio: **Session** $\rightarrow$ **Set Working Directory** $\rightarrow$ **Choose Directory...**
 
@@ -96,6 +101,12 @@ mean(sample_depths)
 sd(sample_depths)
 length(sample_depths)
 
+```
+
+### 2. Package Installation Methods
+
+```{r}
+
 # ------------------------------------------------------------------------------
 # 2. Package Installation Methods
 # ------------------------------------------------------------------------------
@@ -116,6 +127,12 @@ if (!requireNamespace("remotes", quietly = TRUE))
     install.packages("remotes")
 
 # remotes::install_github("developer/repository_name")
+
+```
+
+### 3. Loading Package Libraries
+
+```{r}
 
 # ------------------------------------------------------------------------------
 # 3. Loading Package Libraries
@@ -365,3 +382,15 @@ print(diversity_summary)
 
 
 
+#### Citations
+
+```{r}
+Patterson, N., Price, A. L., & Reich, D. (2006). Population structure and eigenanalysis. PLoS Genetics, 2(12), e190.
+
+Knaus, B. J., & Grünwald, N. J. (2017). vcfr: a package to manipulate and visualize VCF data in R. Molecular Ecology Resources, 17(1), 44-53.
+
+Jombart, T. (2008). adegenet: a R package for the multivariate analysis of genetic markers. Bioinformatics, 24(11), 1403-1405.
+
+Goudet, J. (2005). hierfstat, a package for r to compute and test hierarchical F-statistics. Molecular Ecology Notes, 5(1), 184-186.
+
+```
