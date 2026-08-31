@@ -42,12 +42,25 @@ Your working directory is the main folder where R reads input files (like VCFs o
 1. Go to the top menu bar in RStudio: **Session** $\rightarrow$ **Set Working Directory** $\rightarrow$ **Choose Directory...**
 2. Select your course folder (e.g., `~/evo-genomics-notebook`).
 
+### 
+
 #### Method B: Setting Working Directory via Code
 Run the following code in your R console or script:
 
 ```R
 # Check your current directory location
 getwd()
+
+# Move to your home folder ("~", or the squiggly tilde thing is a shortcut to HOME)
+setwd("~")
+getwd()
+
+# create a new directory called evo-genomics-notebook in your home directory/folder
+
+dir.create("evo-genomics-notebook")
+setwd("~/evo-genomics-notebook")
+getwd()
+
 
 # Set working directory to your project folder (Replace path with your own path)
 # Windows path format:
