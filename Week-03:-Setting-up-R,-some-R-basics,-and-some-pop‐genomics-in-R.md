@@ -39,7 +39,19 @@ In this tutorial, you will set up R and RStudio to perform basic data manipulati
 Your working directory is the main folder where R reads input files (like VCFs or CSVs) and writes output plots/data.
 
 #### Method A: Setting Working Directory via RStudio Graphical Interface
+
+0. Move to your home folder ("~", or the squiggly tilde thing is a shortcut to HOME)
+setwd("~")
+getwd()
+
+# create a new directory called evo-genomics-notebook in your home directory/folder
+
+dir.create("evo-genomics-notebook")
+setwd("~/evo-genomics-notebook")
+getwd()
+
 1. Go to the top menu bar in RStudio: **Session** $\rightarrow$ **Set Working Directory** $\rightarrow$ **Choose Directory...**
+
 2. Select your course folder (e.g., `~/evo-genomics-notebook`).
 
 ### 
@@ -50,17 +62,6 @@ Run the following code in your R console or script:
 ```R
 # Check your current directory location
 getwd()
-
-# Move to your home folder ("~", or the squiggly tilde thing is a shortcut to HOME)
-setwd("~")
-getwd()
-
-# create a new directory called evo-genomics-notebook in your home directory/folder
-
-dir.create("evo-genomics-notebook")
-setwd("~/evo-genomics-notebook")
-getwd()
-
 
 # Set working directory to your project folder (Replace path with your own path)
 # Windows path format:
