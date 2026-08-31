@@ -77,10 +77,10 @@ Run these commands inside your Mac Terminal:
 ```bash
 # 1. Download macOS Miniconda installer (Apple Silicon M1/M2/M3/M4)
 cd ~
-curl -O [https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-arm64.sh](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-arm64.sh)
+curl -O https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-arm64.sh
 
 # Note: For older Intel Macs, use this URL instead:
-# curl -O [https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh)
+# curl -O https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
 
 # 2. Run installer script
 bash Miniconda3-latest-MacOSX-arm64.sh -b -p $HOME/miniconda3
