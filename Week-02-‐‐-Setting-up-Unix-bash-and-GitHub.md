@@ -47,7 +47,7 @@ Run these commands inside your Ubuntu terminal:
 ```bash
 # 1. Download Linux Miniconda installer
 cd ~
-wget [https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh](https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh)
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 
 # 2. Run installer script
 bash Miniconda3-latest-Linux-x86_64.sh -b -p $HOME/miniconda3
