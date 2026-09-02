@@ -366,6 +366,21 @@ ggsave("Figure1_PCA_Ordination_Cleaned.pdf", p_pca, width = 8, height = 6)
 
 ```
 
+# How to save your entire R session
+
+## You can save your data, loaded libraries, plots, etc. and reload them later:
+
+```{r}
+
+
+save.image(file = "my_workspace.RData")
+# Or whatever you would like to call your session, for example "Scutellaria_popgen_2026_09_01.RData"
+
+# To reload in a later session:
+load("my_workspace.RData")
+
+```
+
 ## 6. A few follow-up questions.
 
 ## Q1. How would you characterize these populations at the state/regional level, in terms of Ho, He, and Fis?
