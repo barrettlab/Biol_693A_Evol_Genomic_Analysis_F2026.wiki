@@ -135,6 +135,9 @@ done
 
 ```
 
+### Reality check 1: What did the command above just do?
+
+
 # 7. Call SNPs with bcftools
 
 ```bash
