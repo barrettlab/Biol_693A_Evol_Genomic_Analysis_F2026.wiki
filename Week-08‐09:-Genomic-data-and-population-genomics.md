@@ -135,6 +135,8 @@ done
 
 ```
 
+***
+
 ### Reality check 1: What did the command above just do?
 
 
