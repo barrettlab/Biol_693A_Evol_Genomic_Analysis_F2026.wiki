@@ -173,6 +173,21 @@ bcftools call \
 
 ```
 
+### Reality check 2: what did the command above just do? What do all the flags mean (-m, -d, etc.)? 
+
+```bash
+
+# use the 'man' command to view the manual for any software
+man bcftools
+
+# or, use the --help or -h flag
+bcftools -h
+bcftools --help
+
+```
+
+
+
 # Index the VCF file
 
 ```bash
