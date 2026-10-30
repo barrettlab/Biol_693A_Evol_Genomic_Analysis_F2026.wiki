@@ -83,6 +83,21 @@ wastral -h
 iqtree3 -h
 ```
 
+## Download the data from the google drive link in eCampus and drag all the files into your working directory
+
+```bash
+
+Dataset 1 -- 5 fasta alignments
+6487_paralogs_no_chimeras_mafft_seqkit_trim.fasta
+6295_paralogs_no_chimeras_mafft_seqkit_trim.fasta
+6051_paralogs_no_chimeras_mafft_seqkit_trim.fasta
+5716_paralogs_no_chimeras_mafft_seqkit_trim.fasta
+5596_paralogs_no_chimeras_mafft_seqkit_trim.fasta
+
+Dataset 2 -- 273 fasta alignments in a folder:
+trimmed_aligned_bestparalog
+
+```
 # Run iqtree3 with a loop over the five alignments
 
 ```bash
