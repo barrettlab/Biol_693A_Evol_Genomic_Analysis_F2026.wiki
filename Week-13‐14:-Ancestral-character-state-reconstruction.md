@@ -13,21 +13,21 @@ In comparative biology, discrete characters are traits that fall into distinct, 
 **Ancestral state reconstruction (ASR)** estimates the evolutionary history of a trait by inferring the most likely character states at internal nodes (ancestors) of a phylogenetic tree, given the observed states at the tips (extant species) and the branch lengths separating them.
 Unlike parsimony—which simply minimizes the total number of evolutionary changes without accounting for branch lengths—model-based ASR (such as Maximum Likelihood and Bayesian stochastic character mapping, or SIMMAP) treats character evolution as a continuous-time Markov process. Under this framework:
 
-	Longer branches provide more evolutionary time—and therefore a higher probability—for a character state to change.
+Longer branches provide more evolutionary time—and therefore a higher probability—for a character state to change.
 
-	Rather than assigning a single rigid state to an ancestor, model-based methods estimate **posterior probabilities** (e.g., an 85% probability that an ancestor had state 0 and a 15% probability of state 1), capturing evolutionary uncertainty.
+Rather than assigning a single rigid state to an ancestor, model-based methods estimate **posterior probabilities** (e.g., an 85% probability that an ancestor had state 0 and a 15% probability of state 1), capturing evolutionary uncertainty.
 
 # 3. Models of Character State Evolution
 
 When fitting a continuous-time Markov model to discrete data, we define a **transition rate matrix (Q)** that governs how fast states change into one another. Common models include:
 
-	**ER (Equal Rates)**: All possible transitions between states occur at the exact same rate (q0-1 = q1-0) This is the simplest model (1 parameter).
+**ER (Equal Rates)**: All possible transitions between states occur at the exact same rate (q0-1 = q1-0) This is the simplest model (1 parameter).
 
-	**SYM (Symmetrical)**: Forward and backward transitions between any pair of states occur at the same rate (qi-j = qj-i), though different pairs of states in a multistate character can have different rates. (Note: For a binary trait with only two states, SYM is identical to ER.)
+**SYM (Symmetrical)**: Forward and backward transitions between any pair of states occur at the same rate (qi-j = qj-i), though different pairs of states in a multistate character can have different rates. (Note: For a binary trait with only two states, SYM is identical to ER.)
 
-	**ARD (All-Rates-Different)**: Every possible transition has its own independent rate parameter (q0-1 > or < q1-0). For example, losing a complex structure might happen much faster than gaining it.
+**ARD (All-Rates-Different)**: Every possible transition has its own independent rate parameter (q0-1 > or < q1-0). For example, losing a complex structure might happen much faster than gaining it.
 
-	**Custom / Ordered Models**: Researchers can restrict specific transitions based on biological hypotheses—for instance, requiring a trait to pass through an intermediate state (0 -> 1 -> 2) rather than jumping directly (0 -> 2), or forbidding reversals.
+**Custom / Ordered Models**: Researchers can restrict specific transitions based on biological hypotheses—for instance, requiring a trait to pass through an intermediate state (0 -> 1 -> 2) rather than jumping directly (0 -> 2), or forbidding reversals.
 
 We compare these competing models using **Akaike Information Criterion (AIC)** and AIC weights to identify which evolutionary scenario best explains the tip data without overfitting.
 
@@ -35,11 +35,11 @@ We compare these competing models using **Akaike Information Criterion (AIC)** a
 
 The entries in the Q matrix specify instantaneous transition rates, which are combined with branch lengths (t) via matrix exponentiation (P = eQt) to calculate transition probabilities along every branch of the tree:
 
-	**Equal / Unweighted Rates**: Gains and losses are equally probable per unit of branch length.
+**Equal / Unweighted Rates**: Gains and losses are equally probable per unit of branch length.
 
-	**Weighted / Asymmetric Rates (ARD)**: One direction of evolution is favored over the other (e.g., high rate of trait loss, low rate of trait gain).
+**Weighted / Asymmetric Rates (ARD)**: One direction of evolution is favored over the other (e.g., high rate of trait loss, low rate of trait gain).
 
-	**No Reversals (Irreversible / Dollo-like Models)**: Certain transitions are set to 0 in the Q matrix. In our dataset, we test an irreversible "loss" model for trophic mode, reflecting the biological hypothesis that once a plant loses photosynthetic capacity and becomes fully dependent on fungi, regaining photosynthesis is highly unlikely.
+**No Reversals (Irreversible / Dollo-like Models)**: Certain transitions are set to 0 in the Q matrix. In our dataset, we test an irreversible "loss" model for trophic mode, reflecting the biological hypothesis that once a plant loses photosynthetic capacity and becomes fully dependent on fungi, regaining photosynthesis is highly unlikely.
 
 # 5. Study System & Character States
 
