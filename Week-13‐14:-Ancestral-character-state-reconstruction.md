@@ -96,6 +96,16 @@ tiplabels2.csv
 
 Fig. 1.
 
+# Stochastic character mapping
+
+**Stochastic character mapping** (often called simmapping) is a Bayesian method in evolutionary biology used to simulate and map probable histories of trait evolution (either discrete or continuous) across the branches of a phylogenetic tree. 
+
+- Unlike traditional ancestral state reconstruction—which calculates the most likely state at specific nodes—stochastic mapping generates complete, plausible trajectories (or "simmaps") of when and where character states changed along tree edges.
+
+- It samples possible evolutionary histories in proportion to their posterior probabilities under an explicit evolutionary model (such as continuous-time Markov chains for discrete traits or Brownian motion for continuous traits).
+
+- Because a single map is just one of many possibilities, researchers typically generate hundreds or thousands of stochastic character maps in aggregate to account for uncertainty in phylogeny, branch lengths, and model parameters.
+
 
 
 # Student Discussion Questions:
@@ -108,3 +118,55 @@ Fig. 1.
 
 4.	Can you think of a way that using this kind of ancestral reconstruction method might help you understand you own study system a bit better? How so?
 
+
+
+
+### Useful citations 
+
+Barrett, C. F., Freudenstein, J. V., Li, J., Mayfield-Jones, D. R., Perez, L., Pires, J. C., & Santos, C. (2014). Investigating the path of plastid genome degradation in an early-transitional clade of heterotrophic orchids, and implications for heterotrophic angiosperms. Molecular Biology and Evolution, 31(12), 3095-3112. https://doi.org/10.1093/molbev/msu252
+
+Barrett, C. F., Freudenstein, J. V., Skibicki, S. V., Sinn, B. T., Chung, S.-W., Hsu, T.-C., Liao, W., Lee, S. Y., Luo, Y.-B., Yukawa, T., & Suetsugu, K. (2025). Phylogenomics and intergenomic conflict in a challenging orchid clade (Calypsoinae): monophyly of Corallorhiza, paraphyly of Oreorchis, and resurrection of Kitigorchis. Botanical Journal of the Linnean Society, boae092. https://doi.org/10.1093/botlinnean/boae092
+
+Beaulieu, J. M., O'Meara, B. C., & Donoghue, M. J. (2013). Identifying hidden rate changes in the evolution of a binary morphological character: the evolution of plant habit in campanulid angiosperms. Systematic Biology, 62(5), 725-737. https://doi.org/10.1093/sysbio/syt034
+
+Bollback, J. P. (2006). SIMMAP: Stochastic character mapping of discrete traits on phylogenies. BMC Bioinformatics, 7, 88. https://doi.org/10.1186/1471-2105-7-88
+
+Burnham, K. P., & Anderson, D. R. (2002). Model selection and multimodel inference: A practical information-theoretic approach (2nd ed.). Springer.
+
+Dollo, L. (1893). Les lois de l'évolution. Bulletin de la Société Belge de Géologie, de Paléontologie et d'Hydrologie, 7, 164-166.
+
+Felsenstein, J. (2004). Inferring phylogenies. Sinauer Associates.
+
+Freudenstein, J. V. (1997). A monograph of Corallorhiza (Orchidaceae). Harvard Papers in Botany, 1(10), 5-51.
+
+Goldberg, E. E., & Igić, B. (2008). On phylogenetic tests of irreversible evolution. Evolution, 62(11), 2727-2741. [https://doi.org/10.1111/j.1558-5646.2008.00505.x](https://www.google.com/search?q=https://doi.org/10.1111/j.1558-5646.2008.00505.x)
+
+Harmon, L. J. (2019). Phylogenetic comparative methods: Learning from trees. Open Textbook Library. https://lukejharmon.github.io/pcm/
+
+Huelsenbeck, J. P., Nielsen, R., & Bollback, J. P. (2003). Stochastic mapping of morphological characters. Systematic Biology, 52(2), 131-158. [https://doi.org/10.1080/10635150390192780](https://www.google.com/search?q=https://doi.org/10.1080/10635150390192780)
+
+Lewis, P. O. (2001). A likelihood approach to estimating phylogeny from discrete morphological character data. Systematic Biology, 50(6), 913-925. [https://doi.org/10.1080/106351501753462876](https://www.google.com/search?q=https://doi.org/10.1080/106351501753462876)
+
+Merckx, V. S. F. T. (Ed.). (2013). Mycoheterotrophy: The biology of plants living on fungi. Springer. [https://doi.org/10.1007/978-1-4614-5209-6](https://www.google.com/search?q=https://doi.org/10.1007/978-1-4614-5209-6)
+
+Nielsen, R. (2002). Mapping mutations on phylogenies. Systematic Biology, 51(5), 729-739. [https://doi.org/10.1080/10635150290102393](https://www.google.com/search?q=https://doi.org/10.1080/10635150290102393)
+
+Pagel, M. (1994). Detecting correlated evolution on phylogenies: a general method for the comparative analysis of discrete characters. Proceedings of the Royal Society of London. Series B: Biological Sciences, 255(1342), 37-45. https://doi.org/10.1098/rspb.1994.0006
+
+Pagel, M. (1999). The maximum likelihood approach to reconstructing ancestral character states of discrete characters on phylogenies. Systematic Biology, 48(3), 612-622. https://doi.org/10.1080/106351599260184
+
+Paradis, E., & Schliep, K. (2019). ape 5.0: an environment for modern phylogenetics and evolutionary analyses in R. Bioinformatics, 35(3), 526-528. https://doi.org/10.1093/bioinformatics/bty633
+
+Pearce, N., & Cribb, P. (1997). A revision of the genus Oreorchis (Orchidaceae). Edinburgh Journal of Botany, 54(3), 289-328. https://doi.org/10.1017/S0960428600004145
+
+Pennell, M. W., Eastman, J. M., Slater, G. J., Brown, J. W., Uyeda, J. C., FitzJohn, R. G., Alfaro, M. E., & Harmon, L. J. (2014). geiger v2.0: an expanded suite of methods for fitting macroevolutionary models to phylogenetic trees. Bioinformatics, 30(15), 2216-2218. https://doi.org/10.1093/bioinformatics/btu181
+
+R Core Team. (2025). R: A language and environment for statistical computing. R Foundation for Statistical Computing. https://www.r-project.org/
+
+Revell, L. J. (2012). phytools: an R package for phylogenetic comparative biology (and other things). Methods in Ecology and Evolution, 3(2), 217-223. https://doi.org/10.1111/j.2041-210X.2011.00169.x
+
+Revell, L. J. (2024). phytools 2.0: an updated R ecosystem for phylogenetic comparative methods (and other things). PeerJ, 12, e16505. [https://doi.org/10.7717/peerj.16505](https://www.google.com/search?q=https://doi.org/10.7717/peerj.16505)
+
+Revell, L. J., & Harmon, L. J. (2022). Phylogenetic comparative methods in R. Princeton University Press.
+
+Selosse, M.-A., & Roy, M. (2009). Green plants that feed on fungi: facts and questions about mixotrophy. Trends in Plant Science, 14(2), 64-70. https://doi.org/10.1016/j.tplants.2008.11.004
